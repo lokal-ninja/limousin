@@ -1,6 +1,6 @@
 ---
 title: La Souterraine
 url: /la-souterraine/
-latitude: 46.232
-longitude: 1.485
+latitude: 46.235
+longitude: 1.488
 ---
